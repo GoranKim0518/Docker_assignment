@@ -1,1 +1,23 @@
-[]
+[
+  {
+    "id": 1,
+    "course_name": "데이터베이스",
+    "year": 2025,
+    "semester": 2,
+    "grade": "A+"
+  },
+  {
+    "id": 2,
+    "course_name": "컴퓨터네트워크",
+    "year": 2025,
+    "semester": 1,
+    "grade": "A+"
+  },
+  {
+    "id": 3,
+    "course_name": "데이터시각화",
+    "year": 2025,
+    "semester": 1,
+    "grade": "A+"
+  }
+]
